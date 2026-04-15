@@ -1,0 +1,27 @@
+# Files and directories that should NEVER be committed by the Agent
+# This is an explicit rule file for the AI, functioning alongside .gitignore
+
+# Local AI configuration and logs
+.agents/
+GEMINI.md
+build_output.txt
+build_output2.txt
+skills-lock.json
+LocalAI.md
+
+# Any temporary or generated database schemas not meant for version control yet
+app/schemas/
+
+# Credentials or sensitive test files (if any)
+*.keystore
+*.jks
+local.properties
+.env
+secret*.json
+google-services.json
+
+# Ignore generic build folders (already in .gitignore, but double-enforced for the agent)
+build/
+app/build/
+.gradle/
+.idea/
